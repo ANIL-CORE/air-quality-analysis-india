@@ -225,7 +225,7 @@ Open `Notebook/01_data_cleaning.ipynb` first, then `Notebook/02_eda.ipynb`.
 **Anil Kumar**
 Portfolio Project | Data Analytics | June 2026
 
-[LinkedIn](https://linkedin.com/in/your-profile) • [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/anil-k-443160294/) • [GitHub](https://github.com/ANIL-CORE)
 
 ---
 
